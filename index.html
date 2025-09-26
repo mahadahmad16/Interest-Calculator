@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interest Calculator</title>
+    <style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-image: url(pexels-julio-ricco-1852960-18372324.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    color: hsl(0, 0%, 30%);
+    font-size: 3em;
+    text-align: center;
+}
+form{
+    border: 2px solid white;
+    backdrop-filter: blur(5px);
+    max-width: 350px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px hsla(0, 0%, 0%, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+label{
+    font-size: 2em;
+    font-weight: bold;
+    color: whitesmoke;
+}
+input{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsl(0, 0%, 90%);
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+button{
+    background-color: hsl(0, 100%, 49%);
+    color: white;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(0, 100%, 50%);
+}
+#total{
+    font-size: 2em;
+    color: white;
+}
+#total-amount{
+    color: hsl(0, 100%, 50%);
+    font-weight: bold;
+}
+
+    </style>
+</head>
+<body>
+
+    <br>
+    <form>
+        <br>
+        <label for="principal">Principal Amount:</label>
+        <input type="number" id="principal">
+
+        <label for="rate">Interest Rate: </label>
+        <input type="number" id="rate">
+
+        <label for="years">Years: </label>
+        <input type="number" id="years">
+
+        <button type="button" onclick="calculate()">submit</button>
+
+        <p id="total">Total: <span id="total-amount">$0.00</span></p>
+    </form>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
+    <script src="script.js"></script>
+</body>
+</html>
